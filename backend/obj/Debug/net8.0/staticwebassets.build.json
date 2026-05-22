@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "1khaJkGdnr3BcMNxjBCaj1LNWDzhDv2PHkYSHTbDnVA=",
+  "Source": "RecipeNest.Api",
+  "BasePath": "_content/RecipeNest.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
